@@ -11,6 +11,7 @@
   },
   "scripts": {
     "dev": "quasar dev",
+    "dev:pg": "node _pginfo/managed-launch/dev.mjs --hostname 127.0.0.1 --port 5174",
     "dev:ssr": "quasar dev -m ssr",
     "dev:electron": "quasar dev -m electron",
     "dev:ios": "quasar dev -m ios -e iPhone-14",
