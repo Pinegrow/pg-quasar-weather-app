@@ -207,13 +207,6 @@ export default defineConfig((ctx) => {
         VueDevTools(),
         liveDesigner({
           iconPreferredCase: 'unocss', // default value (can be removed), unocss by default uses the unocss format for icon names
-          tailwindcss: {
-            configPath: 'tailwind.config.ts',
-            cssPath: '@/css/tailwind.css',
-            // themePath: false, // Set to false so that Design Panel is not used
-            // restartOnConfigUpdate: true,
-            restartOnThemeUpdate: true,
-          },
           quasar: {
             /* Please ensure that you update the filenames and paths to accurately match those used in your project. */
             configPath: 'quasar.config.ts',
